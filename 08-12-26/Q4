@@ -1,0 +1,6 @@
+Situation 1: Blog post with 10 photos
+- HTML Approach: <img> with srcset and sizes.
+- Reason: It helps load smaller images on phones, saving mobile data and making the page load faster.
+Situation 2: Wide homepage banner
+- HTML Approach: <picture> with <source> and <img>.
+- Reason: It lets us show a more closely cropped image on mobile screens so the banner fits better and looks clear.
