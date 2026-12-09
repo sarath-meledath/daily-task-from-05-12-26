@@ -1,0 +1,13 @@
+1. Viewer needing dialogue plus sound cues:
+
+kind="captions"
+
+2. Viewer needing translated spoken dialogue:
+
+kind="subtitles"
+
+3. Screen-reader user needing visual action described:
+
+kind="descriptions"
+
+Browsers typically require the muted attribute when using autoplay because they often block videos with automatic sound playback.

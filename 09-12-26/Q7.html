@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Media Lab</title>
+</head>
+<body>
+    <h1>HTML Media Lab</h1>
+
+    <section>
+        <h2>Audio Player</h2>
+
+        <audio controls preload="metadata">
+            <source src="assets/audio.mp3" type="audio/mpeg">
+            <source src="assets/audio.ogg" type="audio/ogg">
+
+            Your browserr does not suppert the audio element.
+        </audio>
+    </section>
+
+    <section>
+        <h2>Video Player</h2>
+
+        <video controls width="540" height="360" poster="assets/car-image.jpg" preload="metadata">
+            <source src="assets/car.mp4" type="video/mp4">
+
+            <track src="caption.vtt" kind="captions" srclang="en" label="English" default></track>
+        </video>
+        Your browser does not support the video element.
+    </section>
+</body>
+</html>
