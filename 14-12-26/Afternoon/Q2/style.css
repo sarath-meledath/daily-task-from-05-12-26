@@ -1,0 +1,31 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    text-align: center;
+}
+
+.stall-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.stall-card {
+    width: 230px;
+    padding: 20px;
+    margin: 15px;
+    border: 2px solid #cbd5e1;
+    border-radius: 10px;
+    background-color: white;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.stall-card:hover {
+    border-color: #f97316;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
