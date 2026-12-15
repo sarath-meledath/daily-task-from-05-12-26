@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.flex-container {
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+}
+
+.box {
+    padding: 30px;
+    color: white;
+    font-size: 20px;
+}
+
+.box-one {
+    background-color: #2563eb;
+    flex: 1;
+}
+
+.box-two {
+    background-color: #16a34a;
+    flex: 2;
+}
+
+.box-three {
+    background-color: #ea580c;
+    flex: 1;
+}
