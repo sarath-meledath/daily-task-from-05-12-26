@@ -1,0 +1,43 @@
+.page {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+@media screen {
+    .top-bar {
+        position: sticky;
+        top: 0;
+        background-color: navy;
+        color: white;
+        padding: 15px;
+    }
+
+    .status {
+        background-color: lightgreen;
+        padding: 10px;
+        color: darkgreen;
+    }
+}
+
+@media print {
+    nav,
+    .extra-button {
+        display: none;
+    }
+
+    .top-bar {
+        position: static;
+        background: white;
+        color: black;
+    }
+
+    body {
+        background: white;
+        color: black;
+    }
+
+    table {
+        background: white;
+    }
+}

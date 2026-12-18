@@ -1,0 +1,39 @@
+.tablet-notice {
+    display: none;
+}
+
+.card-strip {
+    display: flex;
+    gap: 15px;
+}
+
+.card {
+    background-color: lightblue;
+    padding: 30px;
+    flex: 1;
+}
+
+.compact-note {
+    display: none;
+}
+
+@media screen and (min-width: 601px) and (max-width: 900px) {
+    .tablet-notice {
+        display: block;
+        background-color: orange;
+        padding: 15px;
+    }
+}
+
+@media screen and (max-width: 520px),
+       screen and (orientation: portrait) {
+    .card-strip {
+        flex-direction: column;
+    }
+}
+
+@media not screen and (min-width: 768px) {
+    .compact-note {
+        display: block;
+    }
+}

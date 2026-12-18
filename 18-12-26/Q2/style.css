@@ -1,0 +1,36 @@
+.gallery {
+    display: flex;
+    gap: 20px;
+}
+
+.photo {
+    flex: 1;
+    padding: 15px;
+}
+
+.photo img {
+    width: 100%;
+}
+
+@media screen and (orientation: portrait) {
+    .gallery {
+        flex-direction: column;
+    }
+
+    .photo {
+        text-align: center;
+    }
+}
+
+@media screen and (orientation: landscape) {
+    .gallery {
+        flex-direction: row;
+    }
+}
+
+@media screen and (min-width: 900px) {
+    .gallery {
+        max-width: 1200px;
+        margin: auto;
+    }
+}
